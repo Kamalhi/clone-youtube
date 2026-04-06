@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+.sidebar {
+  scrollbar-width: thin;
+  scroll-behavior: smooth;
+  overflow: hidden;
+}
+
+.sidebar:hover {
+  overflow-y: auto;
+  /* transition: all 0.2s ease-in; */
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scroll-padding {
+    scroll-padding-inline: 8px;
+    padding-inline: 10px;
+  }
+}
