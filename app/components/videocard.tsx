@@ -47,7 +47,7 @@ const VideoCard = ({
           <p className="md-text-[13px] text-[#606060] truncate hover:text-black">
             {channel}
           </p>
-          <p className="md:text-[13px] text-[#606060]">
+          <div className="md:text-[13px] text-[#606060]">
             {isLive ? (
               <>
                 <div className="inline-block bg-red-600 px-1.5 py-0.5 rounded-sm mr-1 align-middle">
@@ -60,7 +60,7 @@ const VideoCard = ({
             ) : (
               `${views} views · ${uploadedAt}`
             )}
-          </p>
+          </div>
         </div>
       </div>
     </div>
